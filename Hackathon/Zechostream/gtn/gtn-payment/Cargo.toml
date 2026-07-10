@@ -22,7 +22,7 @@ tokio-stream = "0.1.17"
 tonic = "0.14.2"
 tonic-build = "0.14.2"
 tonic-prost = "0.14.2"
-zcash_primitives = "0.24.0"
+zcash_primitives = "0.29.0"
 zcash_proofs = "0.24.0"
 zcash_keys = { version = "0.10.1", features = ["sapling", "orchard"] }
 zcash_note_encryption = "0.4.1"
